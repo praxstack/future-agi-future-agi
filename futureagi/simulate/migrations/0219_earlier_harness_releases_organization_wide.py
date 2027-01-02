@@ -25,7 +25,7 @@ UPDATE_SAFETY = {
     ),
     "large_volume_rehearsal": True,
     "reviewer": "arjunfagi",
-    "review": "PENDING",
+    "review": "https://github.com/future-agi/future-agi/pull/18938#discussion_r5122651988",
 }
 
 _BACKFILL = "0199_backfill_harness_release_workspace"
